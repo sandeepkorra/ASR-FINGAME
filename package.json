@@ -1,0 +1,12 @@
+{
+  "name": "asr-fingame-simulator",
+  "version": "1.0.0",
+  "description": "Gamified Financial Literacy Simulator for ASR District Students",
+  "scripts": {
+    "server:dev": "npm run dev --prefix server",
+    "client:dev": "npm run dev --prefix client",
+    "test:server": "npm test --prefix server",
+    "build:client": "npm run build --prefix client",
+    "test": "npm test --prefix server"
+  }
+}

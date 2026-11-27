@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d8efe0"/>
+      <stop offset="1" stop-color="#f6e8c6"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#78a982"/>
+      <stop offset="1" stop-color="#315f4c"/>
+    </linearGradient>
+    <linearGradient id="board" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9fff4"/>
+      <stop offset="1" stop-color="#e7f2e7"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#173d30" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1310" cy="155" r="76" fill="#ffe2a6" opacity=".8"/>
+  <path d="M0 482 190 326l154 119 213-238 197 221 171-146 180 190 166-137 329 184v285H0Z" fill="#a2c6a0"/>
+  <path d="m0 588 218-182 177 155 215-215 196 218 212-179 205 194 182-149 195 144v294H0Z" fill="url(#hill)"/>
+  <path d="M0 737c174-78 301-56 445-23 157 36 291 20 430-38 214-90 446-42 725 44v280H0Z" fill="#d0dfb8"/>
+  <g opacity=".65" fill="#477b59">
+    <path d="m112 631 34-74 34 74h-22v49h-24v-49Zm131-53 28-62 28 62h-18v42h-20v-42Zm103 83 36-79 36 79h-23v51h-26v-51Z"/>
+    <path d="m1222 624 31-69 31 69h-20v47h-23v-47Zm125 51 35-77 35 77h-23v52h-25v-52Zm127-76 28-62 28 62h-18v43h-20v-43Z"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="930" y="185" width="510" height="355" rx="28" fill="url(#board)"/>
+    <rect x="962" y="219" width="446" height="282" rx="17" fill="#fff" stroke="#d8e6d9" stroke-width="3"/>
+    <text x="1001" y="278" fill="#2f6147" font-family="Arial,sans-serif" font-size="27" font-weight="700">MONEY PLAN</text>
+    <path d="M1005 447v-93h58v93m17 0V320h58v127m17 0v-69h58v69" fill="#78aa7b"/>
+    <path d="M1005 325h327" stroke="#dbe7db" stroke-width="3" stroke-dasharray="7 9"/>
+    <circle cx="1303" cy="299" r="34" fill="#f3c96e"/>
+    <text x="1303" y="311" text-anchor="middle" fill="#604c23" font-family="Arial,sans-serif" font-size="36" font-weight="700">₹</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="315" y="552" width="816" height="64" rx="22" fill="#956d4a"/>
+    <path d="M365 607v226m716-226v226" stroke="#654a36" stroke-width="28" stroke-linecap="round"/>
+    <rect x="500" y="604" width="455" height="25" rx="12" fill="#f5d894"/>
+  </g>
+  <g>
+    <path d="M463 765c12-108 43-151 102-151s90 43 102 151v73H463Z" fill="#367c72"/>
+    <circle cx="565" cy="568" r="53" fill="#9d6046"/>
+    <path d="M512 559c4-53 99-74 111 2-23-15-51-25-81-18l-30 20Z" fill="#302b28"/>
+    <path d="M581 616c34 7 61 39 68 96l-89-27Z" fill="#e1ae76"/>
+    <path d="M549 646 479 704m133-14 40 55" stroke="#9d6046" stroke-width="19" stroke-linecap="round"/>
+    <path d="M733 765c13-107 43-151 102-151s90 44 102 151v73H733Z" fill="#d08b53"/>
+    <circle cx="835" cy="568" r="53" fill="#8f563e"/>
+    <path d="M784 558c6-53 97-75 110 0-25-15-54-24-83-17l-27 21Z" fill="#232d2a"/>
+    <path d="M817 616c-35 7-61 39-68 96l89-27Z" fill="#d8a46c"/>
+    <path d="m819 646-70 58m133-14 40 55" stroke="#8f563e" stroke-width="19" stroke-linecap="round"/>
+    <rect x="630" y="644" width="105" height="96" rx="8" fill="#fffdf5" transform="rotate(-7 682 692)"/>
+    <path d="m650 671 58-7m-55 23 43-5" stroke="#7ea387" stroke-width="5" stroke-linecap="round"/>
+    <rect x="889" y="669" width="131" height="77" rx="9" fill="#e8f3e7" transform="rotate(5 954 707)"/>
+    <path d="m912 724 29-20 21 9 31-30" fill="none" stroke="#54a17a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g filter="url(#shadow)">
+    <circle cx="1195" cy="697" r="43" fill="#f0c45f"/>
+    <circle cx="1290" cy="725" r="36" fill="#f6d787"/>
+    <circle cx="1374" cy="689" r="46" fill="#eeb94f"/>
+    <text x="1195" y="712" text-anchor="middle" fill="#785c20" font-family="Arial,sans-serif" font-size="40" font-weight="700">₹</text>
+    <text x="1290" y="738" text-anchor="middle" fill="#785c20" font-family="Arial,sans-serif" font-size="34" font-weight="700">₹</text>
+    <text x="1374" y="705" text-anchor="middle" fill="#785c20" font-family="Arial,sans-serif" font-size="42" font-weight="700">₹</text>
+  </g>
+  <path d="M0 887c237-45 383-25 597 21 186 41 348 26 536-8 177-32 303-29 467 8v92H0Z" fill="#274f40" opacity=".92"/>
+</svg>
